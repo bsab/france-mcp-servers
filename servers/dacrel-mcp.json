@@ -1,0 +1,37 @@
+{
+  "name": "Dacrel MCP",
+  "repository_url": "https://github.com/dacrel/mcp",
+  "site_url": "https://github.com/dacrel/mcp/blob/975ad410bb09f2349003595c4fa5fbc3c7f9402a/README.md",
+  "mcp_endpoint": "https://mcp.dacrel.com/mcp",
+  "transport": "streamable-http",
+  "author": "dacrel",
+  "language": "Rust",
+  "license": "MIT",
+  "stars": 0,
+  "category": "legal-tech",
+  "short_description": "French & EU law at any date across 35 official corpora: citation checks, in-force status, and version diffs.",
+  "description": "Official MCP server for French & EU law (Légifrance, BOFiP, KALI, Judilibre, EUR-Lex): hybrid search, point-in-time status, deterministic citation verification, and diffs across 35 official sources.",
+  "tags": [
+    "legifrance",
+    "bofip",
+    "kali",
+    "judilibre",
+    "french-law",
+    "eu-law",
+    "citation-verification",
+    "case-law"
+  ],
+  "tools": [
+    "search_law",
+    "get_document",
+    "get_documents_batch",
+    "get_citations",
+    "check_in_force",
+    "verify_citations",
+    "diff_versions",
+    "list_sources",
+    "get_account_balance",
+    "send_feedback"
+  ],
+  "last_verified": "2026-12-20"
+}

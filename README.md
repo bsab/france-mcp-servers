@@ -13,7 +13,7 @@
   <a href="https://github.com/bsab/france-mcp-servers/actions/workflows/link-check.yml"><img src="https://github.com/bsab/france-mcp-servers/actions/workflows/link-check.yml/badge.svg" alt="Link check"/></a>
   <a href="https://github.com/bsab/france-mcp-servers/actions/workflows/pages.yml"><img src="https://github.com/bsab/france-mcp-servers/actions/workflows/pages.yml/badge.svg" alt="GitHub Pages"/></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-green.svg" alt="MIT License"/></a>
-  <img src="https://img.shields.io/badge/MCP%20servers-16-blue.svg" alt="16 servers"/>
+  <img src="https://img.shields.io/badge/MCP%20servers-17-blue.svg" alt="17 servers"/>
   <img src="https://img.shields.io/badge/categories-7-orange.svg" alt="7 categories"/>
 <!-- END:badges -->
 </p>
@@ -207,6 +207,14 @@ not a runtime test. No third-party MCP server or tool was executed.
     <td>Python</td>
     <td>Community MCP server for searching, reading, and exporting French court decisions from the Cour de cassation&#x27;s Judilibre API.</td>
     <td align="center">—</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/dacrel/mcp">Dacrel MCP</a></td>
+    <td align="right">Unassessed</td>
+    <td align="right">0</td>
+    <td>Rust</td>
+    <td>French &amp; EU law at any date across 35 official corpora: citation checks, in-force status, and version diffs.</td>
+    <td align="center"><a href="https://mcp.dacrel.com/mcp" target="_blank" rel="noopener noreferrer" title="Open MCP endpoint: Dacrel MCP"><kbd>Connect</kbd></a></td>
   </tr>
   </tbody>
 </table>
