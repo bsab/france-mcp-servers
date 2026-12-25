@@ -1,0 +1,19 @@
+{
+  "name": "whichprogram",
+  "site_url": "https://www.whichprogram.com/mcp/help",
+  "mcp_endpoint": "https://www.whichprogram.com/mcp",
+  "transport": "streamable-http",
+  "author": "blogmojo",
+  "language": "TypeScript",
+  "license": null,
+  "stars": 0,
+  "category": "data-statistics",
+  "description": "Find affiliate programs available in France and compare commissions, payout conditions and cookie durations by network. Read-only access in English and German, with no account or API key.",
+  "tags": [
+    "france",
+    "affiliate-marketing",
+    "e-commerce",
+    "commissions"
+  ],
+  "last_verified": "2026-12-25"
+}
